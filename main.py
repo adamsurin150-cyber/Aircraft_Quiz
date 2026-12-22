@@ -15,26 +15,66 @@ aircraft_data = [
     #easy
     {'name': 'F-16 Fighting Falcon', 'country': 'USA', 'role': 'Multirole fighter', 'gen': '4th', 'diff': 'easy', 'img': 'f16.jpg'},
     {'name': 'A-10 Thunderbolt II', 'country': 'USA', 'role': 'Close air support', 'gen': '3rd', 'diff': 'easy', 'img': 'a10.jpg'},
+    {'name': 'F-22 Raptor', 'country': 'USA', 'role': 'Stealth air superiority', 'gen': '5th', 'diff': 'easy', 'img': 'f22.jpg'},
+    {'name': 'F-35 Lightning II', 'country': 'USA', 'role': 'Stealth multirole', 'gen': '5th', 'diff': 'easy', 'img': 'f35.jpg'},
+    {'name': 'F-14 Tomcat', 'country': 'USA', 'role': 'Interceptor', 'gen': '4th', 'diff': 'easy', 'img': 'f14.jpg'},
+    {'name': 'f-117 Nighthawk', 'country': 'USA', 'role': 'Stealth attack', 'gen': '4th', 'diff': 'easy', 'img': 'f117.jpg'},
+    {'name': 'AV-8B Harrier II', 'country': 'USA', 'role': 'VTOL<--(hover) Attack', 'gen': '4th', 'diff': 'easy', 'img': 'av8b.jpg'},
+    {'name': 'B-52 Stratofortress', 'country': 'USA', 'role': 'Strategic bomber', 'diff': 'easy', 'img': 'b52.jpg'},
+    {'name': 'B-2 Spirit', 'country': 'USA', 'role': 'Stealth bomber', 'diff': 'easy', 'img': 'b2.jpg'},
+    {'name': 'C-130 Hercules', 'country': 'USA', 'role': 'Military transport', 'diff': 'easy', 'img': 'c130.jpg'},
+    {'name': 'MiG-21 Fishbed', 'country': 'Russia', 'role': 'Interceptor', 'gen': '2nd', 'diff': 'easy', 'img': 'mig21.jpg'},
+    {'name': 'MiG-29 Fulcrum', 'country': 'Russia', 'role': 'Air superiority fighter', 'gen': '4th', 'diff': 'easy', 'img': 'mig29.jpg'},
+    {'name': 'Su-27 Flanker', 'country': 'Russia', 'role': 'Air superiority fighter', 'gen': '4th', 'diff': 'easy', 'img': 'su27.jpg'},
+    {'name': 'Su-57 Felon', 'country': 'Russia', 'role': 'Stealth multirole', 'gen': '5th', 'diff': 'easy', 'img': 'su57.jpg'},
+    {'name': 'Su-25 Frogfoot', 'country': 'Russia', 'role': 'Close air support', 'gen': '3rd', 'diff': 'easy', 'img': 'su25.jpg'},
+    {'name': 'A-4 Skyhawk', 'country': 'USA', 'role': 'Carrier attack', 'gen': '2nd', 'diff': 'easy', 'img': 'a4.jpg'},
+    {'name': 'F-5 Tiger II', 'country': 'USA', 'role': 'Light fighter', 'gen': '3rd', 'diff': 'easy', 'img': 'f5.jpg'},
+    {'name': 'J-20 Mighty Dragon', 'country': 'China', 'role': 'Stealth air superiority', 'gen': '5th', 'diff': 'easy', 'img': 'j20.jpg'},
 
-
+    #medium
+    {'name': 'F-15 Eagle', 'country': 'USA', 'role': 'Air superiority fighter', 'gen': '4th', 'diff': 'medium', 'img': 'f15.jpg'},
+    {'name': 'F/A-18C Hornet', 'country': 'USA', 'role': 'Carrier multirole', 'gen': '4th', 'diff': 'medium', 'img': 'fa18.jpg'},
+    {'name': 'F-4 Phantom II', 'country': 'USA', 'role': 'Interceptor/bomber', 'gen': '3rd', 'diff': 'medium', 'img': 'f4.jpg'},
+    {'name': 'F-104 Starfighter', 'country': 'USA', 'role': 'Interceptor', 'gen': '2nd', 'diff': 'mudium', 'img': 'f104.jpg'},
+    {'name': 'B-1B Lancer', 'country': 'USA', 'role': 'Supersonic bomber', 'diff': 'medium', 'img': 'b1.jpg'},
+    {'name': 'MiG-23 Flogger', 'country': 'Russia', 'role': 'Fighter-bomber', 'gen': '3rd', 'diff': 'medium', 'img': 'mig23.jpg'},
+    {'name': 'Mig-31 Foxhound', 'country': 'Russia', 'role': 'Interceptor', 'gen': '4th', 'diff': 'medium', 'img': 'mig31.jpg'},
+    {'name': 'Su-34 Fullback', 'country': 'Russia', 'role': 'Fighter-bomber', 'gen': '4th', 'diff': 'medium', 'img': 'su34.jpg'},
+    {'name': 'Eurofighter Typhoon', 'country': 'United Kingdom, Germany, Italy, and Spain.', 'role': 'Multirole fighter', 'gen': '4.5', 'diff': 'medium', 'img': 'typhoon.jpg'},
+    {'name': 'Dassault Rafale', 'country': 'France', 'role': 'Multirole fighter', 'gen': '4.5', 'diff': 'medium', 'img':'rafale.jpg'},
+    {'name': 'Dassault Mirrage 2000', 'country': 'France', 'role': 'Multirole fighter', 'gen': '4th', 'diff': 'medium', 'img': 'mirage2000.jpg'},
+    {'name': 'Dassault Mirage F1', 'country': 'France', 'role': 'Multirole fighter', 'gen': '3rd', 'diff': 'medium', 'img': 'miragef1.jpg'},
+    {'name': 'Saab JAS 39 Gripen', 'country': 'Sweden', 'role': 'Multirole fighter', 'gen': '4.5', 'diff': 'medium', 'img':'gripen.jpg'},
+    {'name': 'Panvia Tornado', 'country': 'Germany, Italy, UK, Saudi Arabia', 'role': 'Strike/ECR fighter', 'gen': '4th', 'diff': 'medium', 'img': 'tornado.jpg'},
+    {'name': 'L-39 Albatros', 'country': 'Czechoslovakia', 'role': 'Jet trainer/ light attack', 'diff': 'medium', 'img': 'l39.jpg'},
+    {'name': 'JF-17 Thunder', 'country': 'Pakistan/China', 'role': 'Light multirole', 'gen': '4th', 'diff': 'medium', 'img': 'jf17.jpg'},
 ]
+
+
 
 score = 0
 total = 0
 current = None
 answered = False
 current_photo = None
+MAX_QUESTIONS = 10
+remaining_planes = []
 
 def start_quiz():
-    global score, total
+    global score, total, remaining_planes
     score = 0
     total = 0
+    remaining_planes = random.sample(aircraft_data, MAX_QUESTIONS) 
     next_question()
 
 def next_question():
-    global current, answered, current_photo
+    global current, answered, current_photo, remaining_planes
+    if not remaining_planes:
+        return
+    
     answered = False
-    current = random.choice(aircraft_data)
+    current = remaining_planes.pop()
     
     img_path = os.path.join(ASSETS_DIR, current['img'])
     if os.path.exists(img_path):
@@ -50,7 +90,8 @@ def next_question():
         image_label.config(image='')
         current_photo = None
 
-    question_label.config(text='What aircraft is shown?')
+    question_label.config(text=f'What aircraft is shown? ({total + 1}/ {MAX_QUESTIONS})')
+    info_label.config(text='')
 
     choices = [current['name']]
     others = [a['name'] for a in aircraft_data if a['name'] !=  current['name']]
@@ -82,12 +123,17 @@ def check_answear(chosen):
 
     if chosen == current['name']:
         score += 1
-        feedback_label.config(text=f'CORRECT{current['name']}', fg='#4CAF50')    
+        feedback_label.config(text=f'CORRECT:{current['name']}', fg='#4CAF50')    
     else:
-        feedback_label.config(text=f'WRONG Correct answer: {current['name']}', fg='#f44336')
+        feedback_label.config(text=f'WRONG, Correct answer: {current['name']}', fg='#f44336')
+    info_label.config(
+        text=f"Countrys: {current.get('country', '-')}  |  Role: {current.get('role', '-')}   |   Gen: {current.get('gen', '-')}"
+    )
+    if total >= MAX_QUESTIONS:
+        
 
-        next_button.config(state='normal')
-        update_score()
+    next_button.config(state='normal')
+    update_score()
 
 def update_score():
     score_label.config(text=f'Score: {score} / {total}')
@@ -133,6 +179,8 @@ for i in range(4):
 
 feedback_label = tk.Label(root, text='', font=('Arial', 12, 'bold'), bg='#1e1e1e', fg='white')
 feedback_label.pack(pady=6)
+info_label = tk.Label(root, text='', font=('Arial', 11), fg= '#cccccc', bg='#1e1e1e', wraplength=600)
+info_label.pack(pady=4)
 
 control_frame = tk.Frame(root, bg='#1e1e1e')
 control_frame.pack(pady=6)
